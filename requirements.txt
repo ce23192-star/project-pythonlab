@@ -1,0 +1,12 @@
+tensorflow
+keras
+fastapi
+uvicorn
+pillow
+numpy
+opencv-python
+matplotlib
+scikit-learn
+streamlit
+requests
+python-multipart
